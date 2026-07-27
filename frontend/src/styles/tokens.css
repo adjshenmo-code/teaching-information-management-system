@@ -1,0 +1,27 @@
+:root {
+  --ink-950: #111c2f;
+  --ink-800: #27364d;
+  --ink-600: #526079;
+  --ink-400: #8994a6;
+  --teal-700: #087a79;
+  --teal-600: #0b8b88;
+  --teal-100: #dff3f2;
+  --teal-050: #eff9f8;
+  --amber-600: #d98712;
+  --amber-100: #fff2d9;
+  --blue-100: #e7f1ff;
+  --green-100: #e6f6e8;
+  --red-100: #ffebea;
+  --white: #ffffff;
+  --surface: #f7f9fb;
+  --line: #dfe5eb;
+  --line-soft: #edf1f4;
+  --shadow: 0 8px 24px rgba(20, 45, 70, 0.08);
+  --radius: 10px;
+  --sidebar: 204px;
+  --font-ui: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  --el-color-primary: #0b8b88;
+  --el-border-radius-base: 8px;
+  --el-font-size-base: 14px;
+}
+

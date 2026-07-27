@@ -1,0 +1,13 @@
+services:
+  nginx:
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/nginx/nginx.production.conf.example:/etc/nginx/nginx.conf:ro
+      - ./deploy/tls:/etc/nginx/tls:ro
+  backend:
+    environment:
+      APP_ENV: production
+      SESSION_COOKIE_SECURE: "true"
+      SEED_DEMO: "false"

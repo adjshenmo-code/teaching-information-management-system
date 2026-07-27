@@ -1,0 +1,2 @@
+"""Session-based browser authentication."""
+

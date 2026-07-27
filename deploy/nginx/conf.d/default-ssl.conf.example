@@ -1,0 +1,3 @@
+# Compatibility pointer: the complete HTTPS reverse-proxy example now lives at
+# ../nginx.production.conf.example. Copy it to private deployment configuration,
+# update server_name, and mount fullchain.pem/privkey.pem from a secret location.
